@@ -1,6 +1,6 @@
 # Guia Definitivo Git e GitHub
 
-## Iniando um Repositório
+## Iniciando um Repositório
 
 - 1º Passo - Instalar o Git no computador (Software de 
 Versionamento Local)
@@ -22,3 +22,17 @@ GIT <-> GITHUB
 - 5º Passo - Adicionar meus arquivos ao repositório Local
     - git add +nome_do_arquivo
     - git add . (adicionar todos os arquivos de uma única vez)
+
+- 6º Passo - Git Commit - Criar o Versionamento Local
+    - git commit -m "Sua Mensagem"
+
+- 7º Passo - Sincronizar o repositório Local com o GitHub
+    - git push -u origin main
+
+- 8º Passo - Clonar um Repositório da Nuvem
+    - git clone +link_do_repositorio_github
+
+- 9º Passo - Atualizar um repositório Local
+    - git pull origin main
+
+## Criando um Repositório Colaborativo
